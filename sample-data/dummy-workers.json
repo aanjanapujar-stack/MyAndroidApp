@@ -1,0 +1,35 @@
+[
+  {
+    "fullName": "ಲಕ್ಷ್ಮಿ ಅಕ್ಕ",
+    "skillKey": "cleaning",
+    "dailyRate": 600,
+    "area": "ಶಿವಮೊಗ್ಗ",
+    "phoneNumber": "+919876543210",
+    "availableToday": true,
+    "ratingAverage": 4.8,
+    "ratingCount": 23,
+    "verified": true
+  },
+  {
+    "fullName": "ಮಂಜುನಾಥ್",
+    "skillKey": "plumbing",
+    "dailyRate": 900,
+    "area": "ತೀರ್ಥಹಳ್ಳಿ",
+    "phoneNumber": "+919812345670",
+    "availableToday": true,
+    "ratingAverage": 4.6,
+    "ratingCount": 17,
+    "verified": true
+  },
+  {
+    "fullName": "ಸವಿತಾ",
+    "skillKey": "cooking",
+    "dailyRate": 700,
+    "area": "ಭದ್ರಾವತಿ",
+    "phoneNumber": "+919900112233",
+    "availableToday": false,
+    "ratingAverage": 4.9,
+    "ratingCount": 31,
+    "verified": true
+  }
+]

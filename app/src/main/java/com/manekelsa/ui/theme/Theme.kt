@@ -1,0 +1,30 @@
+package com.manekelsa.ui.theme
+
+import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.lightColorScheme
+import androidx.compose.runtime.Composable
+
+private val LightColors = lightColorScheme(
+    primary = Forest,
+    onPrimary = Mist,
+    secondary = Clay,
+    tertiary = Sun,
+    background = Mist,
+    surface = Mist,
+    onBackground = Ink,
+    onSurface = Ink,
+    surfaceVariant = Line
+)
+
+@Composable
+fun ManeKelsaTheme(
+    darkTheme: Boolean = isSystemInDarkTheme(),
+    content: @Composable () -> Unit
+) {
+    MaterialTheme(
+        colorScheme = LightColors,
+        typography = Typography,
+        content = content
+    )
+}

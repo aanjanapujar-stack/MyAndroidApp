@@ -1,0 +1,16 @@
+{
+  "rules": {
+    "availability": {
+      "$workerId": {
+        ".read": true,
+        ".write": "auth != null",
+        "availableToday": {
+          ".validate": "newData.isBoolean()"
+        },
+        "updatedAt": {
+          ".validate": "newData.isNumber()"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return signedIn() && request.auth.uid == userId;
+    }
+
+    match /users/{userId} {
+      allow read, write: if isOwner(userId);
+    }
+
+    match /workers/{workerId} {
+      allow read: if true;
+      allow create: if signedIn();
+      allow update: if signedIn() && (
+        resource.data.userId == request.auth.uid ||
+        request.resource.data.userId == request.auth.uid
+      );
+      allow delete: if signedIn();
+    }
+
+    match /ratings/{ratingId} {
+      allow read: if true;
+      allow create: if signedIn()
+        && request.resource.data.residentId == request.auth.uid
+        && request.resource.data.score >= 1
+        && request.resource.data.score <= 5;
+    }
+
+    match /categories/{categoryId} {
+      allow read: if true;
+      allow write: if signedIn();
+    }
+  }
+}
