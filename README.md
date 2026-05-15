@@ -15,14 +15,6 @@ Kannada-first Android app for a hyperlocal worker hiring platform. Residents can
 - Firebase Storage
 - Coroutines + StateFlow
 
-## Open In Android Studio
-
-1. Extract `ManeKelsa.zip`.
-2. Open Android Studio.
-3. Choose `Open`.
-4. Select the extracted `ManeKelsa` folder.
-5. Let Gradle sync finish.
-
 ## Firebase Setup
 
 1. Open [Firebase Console](https://console.firebase.google.com/).
@@ -44,7 +36,6 @@ app/google-services.json
    - Authentication: Phone provider
    - Firestore Database
    - Realtime Database
-   - Storage
 
 7. Paste these rule files in Firebase Console:
    - `firestore.rules`
